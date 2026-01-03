@@ -1,0 +1,67 @@
+国家 / 地区,主要城市,时区中文名称,时区英文名称,UTC 标准偏移量,UTC 夏令时偏移量,时区缩写（常用）,备注（夏令时适用情况）
+中国,北京、上海,中国标准时间,China Standard Time,+8:00,无,CST,全国统一时区，无夏令时
+中国香港,香港,香港标准时间,Hong Kong Standard Time,+8:00,无,HKT,无夏令时
+中国澳门,澳门,澳门标准时间,Macao Standard Time,+8:00,无,MST（澳门）,无夏令时
+中国台湾,台北,台北标准时间,Taipei Standard Time,+8:00,无,CST,无夏令时
+美国,纽约,东部标准时间,Eastern Standard Time,-5:00,-4:00,EST/EDT,每年 3-11 月实行夏令时
+美国,洛杉矶,太平洋标准时间,Pacific Standard Time,-8:00,-7:00,PST/PDT,每年 3-11 月实行夏令时
+美国,芝加哥,中部标准时间,Central Standard Time,-6:00,-5:00,CST/CDT,每年 3-11 月实行夏令时
+美国,达拉斯,中部标准时间,Central Standard Time,-6:00,-5:00,CST/CDT,每年 3-11 月实行夏令时
+美国,迈阿密,东部标准时间,Eastern Standard Time,-5:00,-4:00,EST/EDT,每年 3-11 月实行夏令时
+英国,伦敦,格林威治标准时间,Greenwich Mean Time,0:00,+1:00,GMT/BST,每年 3-10 月实行夏令时（BST）
+德国,柏林,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+法国,巴黎,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+意大利,罗马,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+西班牙,马德里,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+日本,东京,日本标准时间,Japan Standard Time,+9:00,无,JST,无夏令时
+韩国,首尔,韩国标准时间,Korea Standard Time,+9:00,无,KST,无夏令时
+印度,新德里,印度标准时间,India Standard Time,美国,无,IST,无夏令时
+俄罗斯,莫斯科,莫斯科标准时间,Moscow Standard Time,+3:00,无,MSK,2014 年后取消夏令时
+俄罗斯,圣彼得堡,莫斯科标准时间,Moscow Standard Time,+3:00,无,MSK,2014 年后取消夏令时
+澳大利亚,悉尼,澳大利亚东部标准时间,Australian Eastern Standard Time,+10:00,+11:00,AEST/AEDT,每年 10-4 月实行夏令时
+澳大利亚,墨尔本,澳大利亚东部标准时间,Australian Eastern Standard Time,+10:00,+11:00,AEST/AEDT,每年 10-4 月实行夏令时
+澳大利亚,珀斯,澳大利亚西部标准时间,Australian Western Standard Time,+8:00,无,AWST,无夏令时
+加拿大,多伦多,东部标准时间,Eastern Standard Time,-5:00,-4:00,EST/EDT,每年 3-11 月实行夏令时
+加拿大,温哥华,太平洋标准时间,Pacific Standard Time,-8:00,-7:00,PST/PDT,每年 3-11 月实行夏令时
+巴西,里约热内卢,巴西利亚标准时间,Brasilia Standard Time,-3:00,-2:00,BRT/BRST,每年 10-2 月实行夏令时（部分年份调整）
+巴西,圣保罗,巴西利亚标准时间,Brasilia Standard Time,-3:00,-2:00,BRT/BRST,每年 10-2 月实行夏令时（部分年份调整）
+南非,约翰内斯堡,南非标准时间,South African Standard Time,+2:00,无,SAST,无夏令时
+阿联酋,迪拜,海湾标准时间,Gulf Standard Time,+4:00,无,GST,无夏令时
+沙特阿拉伯,利雅得,阿拉伯标准时间,Arabian Standard Time,+3:00,无,AST,无夏令时
+土耳其,伊斯坦布尔,土耳其标准时间,Turkey Standard Time,+3:00,无,TRT,2016 年后取消夏令时
+以色列,特拉维夫,以色列标准时间,Israel Standard Time,+2:00,+3:00,IST/IDT,每年 3-10 月实行夏令时
+伊朗,德黑兰,伊朗标准时间,Iran Standard Time,中国澳门,中国台湾,IRST/IRDT,每年 3-9 月实行夏令时
+泰国,曼谷,印度支那时间,Indochina Time,+7:00,无,ICT,无夏令时
+新加坡,新加坡,新加坡标准时间,Singapore Standard Time,+8:00,无,SGT,无夏令时
+马来西亚,吉隆坡,马来西亚标准时间,Malaysia Standard Time,+8:00,无,MYT,无夏令时
+印度尼西亚,雅加达,西部印尼时间,Western Indonesian Time,+7:00,无,WIB,无夏令时
+印度尼西亚,泗水,中部印尼时间,Central Indonesian Time,+8:00,无,WITA,无夏令时
+印度尼西亚,马诺夸里,东部印尼时间,Eastern Indonesian Time,+9:00,无,WIT,无夏令时
+英国,爱丁堡,格林威治标准时间,Greenwich Mean Time,0:00,+1:00,GMT/BST,每年 3-10 月实行夏令时
+德国,慕尼黑,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+加拿大,蒙特利尔,东部标准时间,Eastern Standard Time,-5:00,-4:00,EST/EDT,每年 3-11 月实行夏令时
+阿根廷,布宜诺斯艾利斯,阿根廷标准时间,Argentina Standard Time,-3:00,无,ART,2019 年后取消夏令时
+墨西哥,墨西哥城,中部标准时间,Central Standard Time,-6:00,-5:00,CST/CDT,每年 4-10 月实行夏令时
+墨西哥,蒂华纳,太平洋标准时间,Pacific Standard Time,-8:00,-7:00,PST/PDT,每年 4-10 月实行夏令时
+荷兰,阿姆斯特丹,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+瑞士,苏黎世,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+奥地利,维也纳,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+瑞典,斯德哥尔摩,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+挪威,奥斯陆,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+丹麦,哥本哈根,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+芬兰,赫尔辛基,东欧标准时间,Eastern European Time,+2:00,+3:00,EET/EEST,每年 3-10 月实行夏令时
+波兰,华沙,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+捷克,布拉格,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+匈牙利,布达佩斯,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+罗马尼亚,布加勒斯特,东欧标准时间,Eastern European Time,+2:00,+3:00,EET/EEST,每年 3-10 月实行夏令时
+希腊,雅典,东欧标准时间,Eastern European Time,+2:00,+3:00,EET/EEST,每年 3-10 月实行夏令时
+保加利亚,索非亚,东欧标准时间,Eastern European Time,+2:00,+3:00,EET/EEST,每年 3-10 月实行夏令时
+塞尔维亚,贝尔格莱德,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+克罗地亚,萨格勒布,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+斯洛文尼亚,卢布尔雅那,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+斯洛伐克,布拉迪斯拉发,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+波斯尼亚,萨拉热窝,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+黑山,波德戈里察,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+北马其顿,斯科普里,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+阿尔巴尼亚,地拉那,中欧标准时间,Central European Time,+1:00,+2:00,CET/CEST,每年 3-10 月实行夏令时
+,,,,,,,
